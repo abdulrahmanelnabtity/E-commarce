@@ -64,4 +64,5 @@ The app talks to `https://ecommerce.routemisr.com/api/v1`, so no local backend i
 ## 👤 Author
 
 **NEXORA** — Full Stack Developer (.NET | React)
-[LinkedIn](https://github.com/abdulrahmanelnabtity) · [GitHub](https://github.com/abdulrahmanelnabtity)
+[GitHub](https://github.com/abdulrahmanelnabtity)
+
